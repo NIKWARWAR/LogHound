@@ -19,15 +19,5 @@
     "C:\\Users\\Davus\\.nuget\\packages\\xunit.extensibility.execution\\2.9.3\\xunit.extensibility.execution.2.9.3.nupkg.sha512",
     "C:\\Users\\Davus\\.nuget\\packages\\xunit.runner.visualstudio\\3.1.4\\xunit.runner.visualstudio.3.1.4.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс службы для источника https://api.nuget.org/v3/index.json.",
-      "projectPath": "C:\\Users\\Davus\\OneDrive\\Desktop\\LongHound\\LogHound.Tests\\LogHound.Tests.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\Davus\\OneDrive\\Desktop\\LongHound\\LogHound.Tests\\LogHound.Tests.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }
