@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LogHound.Cli/LogHound.Cli.csproj" />
+  <Project Path="LogHound.Core/LogHound.Core.csproj" />
+  <Project Path="LogHound.Tests/LogHound.Tests.csproj" />
+</Solution>
