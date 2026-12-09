@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LogHound.Cli")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+770c23177e7c34a48ba94696fddfa36e8f58e363")]
 [assembly: System.Reflection.AssemblyProductAttribute("LogHound.Cli")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LogHound.Cli")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

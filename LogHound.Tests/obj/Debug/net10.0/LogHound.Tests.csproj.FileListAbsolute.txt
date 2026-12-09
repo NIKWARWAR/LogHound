@@ -297,3 +297,4 @@ C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Tests\obj\Debug\net10.0\refin
 C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Tests\obj\Debug\net10.0\LogHound.Tests.pdb
 C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Tests\obj\Debug\net10.0\LogHound.Tests.genruntimeconfig.cache
 C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Tests\obj\Debug\net10.0\ref\LogHound.Tests.dll
+C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Tests\obj\Debug\net10.0\LogHound.Tests.sourcelink.json

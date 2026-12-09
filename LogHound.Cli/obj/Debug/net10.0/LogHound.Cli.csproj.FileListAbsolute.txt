@@ -53,3 +53,4 @@ C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Cli\obj\Debug\net10.0\refint\
 C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Cli\obj\Debug\net10.0\LogHound.Cli.pdb
 C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Cli\obj\Debug\net10.0\LogHound.Cli.genruntimeconfig.cache
 C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Cli\obj\Debug\net10.0\ref\LogHound.Cli.dll
+C:\Users\Davus\OneDrive\Desktop\LongHound\LogHound.Cli\obj\Debug\net10.0\LogHound.Cli.sourcelink.json

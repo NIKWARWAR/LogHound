@@ -10,11 +10,14 @@
 ```bash
 dotnet build
 dotnet test
-dotnet run --project LogHound.Cli
+dotnet run --project LogHound.Cli -- .\access.log
+Запись отчёта с находками:
+dotnet run --project .\LogHound.Cli -- .\access.log --codes 401,403 --threshold 5 --window 60 --report .\report.csv
+Get-Content .\report.csv
+Отчёт при отсутствии находок:
+dotnet run --project .\LogHound.Cli -- .\access.log --codes 401,403 --threshold 999 --window 60 --report .\empty_report.csv
+Get-Content .\empty_report.csv
+Ошибка записи (например, путь к существующей папке):
+dotnet run --project .\LogHound.Cli -- .\access.log --report .\
+$LASTEXITCODE
 ```
-
-### Структура
-
-- LogHound.Core - логика (парсер, детекторы)
-- LogHound.Cli - консольная программа
-- LogHound.Tests - тесты
