@@ -1,4 +1,4 @@
-﻿using LogHound.Core;
+using LogHound.Core;
 
 try
 {
