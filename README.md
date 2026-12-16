@@ -19,3 +19,19 @@ Get-Content .\empty_report.csv
 dotnet run --project .\LogHound.Cli -- .\access.log --report .\
 $LASTEXITCODE
 ```
+
+### Формат вывода
+
+По умолчанию результаты выводятся в текстовом формате. Для JSON используйте:
+
+```bash
+dotnet run --project LogHound.Cli -- .\\access.log --format json
+```
+
+JSON-режим выводит в стандартный поток только массив находок. CSV-отчёт можно создавать независимо от формата вывода:
+
+```bash
+dotnet run --project LogHound.Cli -- .\\access.log --format json --report .\\report.csv
+```
+
+Допустимые значения `--format`: `text` и `json`.

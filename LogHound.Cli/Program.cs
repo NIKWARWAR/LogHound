@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Text;
+using System.Text.Json;
 using LogHound.Core;
 
 try
@@ -9,6 +10,7 @@ try
     var windowSeconds = 60;
     string? filePath = null;
     string? reportPath = null;
+    var outputFormat = "text";
 
     for (var i = 0; i < args.Length; i++)
     {
@@ -40,6 +42,15 @@ try
                     windowSeconds < 0)
                 {
                     Console.Error.WriteLine("Ошибка: некорректное значение для --window (ожидается целое число секунд >= 0).");
+                    return 1;
+                }
+                break;
+
+            case "--format":
+                if (!TryGetNextValue(args, ref i, out outputFormat) ||
+                    (outputFormat != "text" && outputFormat != "json"))
+                {
+                    Console.Error.WriteLine("Ошибка: неизвестный формат вывода. Допустимые значения: text, json.");
                     return 1;
                 }
                 break;
@@ -102,18 +113,33 @@ try
         }
     }
 
-    Console.WriteLine($"Всего строк: {totalLines}");
-    Console.WriteLine($"Разобрано: {parsedLines}");
-    Console.WriteLine($"Не разобрано: {failedLines}");
-
     var detector = new FailedRequestDetector();
     var findings = detector.Detect(entries, codes, threshold, TimeSpan.FromSeconds(windowSeconds));
 
-    Console.WriteLine($"Найдено срабатываний: {findings.Count}");
-    foreach (var finding in findings)
+    if (outputFormat == "json")
     {
-        Console.WriteLine(
-            $"{finding.Ip} | count={finding.Count} | first={finding.First:O} | last={finding.Last:O}");
+        var jsonFindings = findings.Select(finding => new
+        {
+            ip = finding.Ip,
+            count = finding.Count,
+            first = finding.First,
+            last = finding.Last
+        });
+
+        Console.WriteLine(JsonSerializer.Serialize(jsonFindings));
+    }
+    else
+    {
+        Console.WriteLine($"Всего строк: {totalLines}");
+        Console.WriteLine($"Разобрано: {parsedLines}");
+        Console.WriteLine($"Не разобрано: {failedLines}");
+        Console.WriteLine($"Найдено срабатываний: {findings.Count}");
+
+        foreach (var finding in findings)
+        {
+            Console.WriteLine(
+                $"{finding.Ip} | count={finding.Count} | first={finding.First:O} | last={finding.Last:O}");
+        }
     }
 
     if (reportPath is not null)
